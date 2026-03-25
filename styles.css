@@ -272,7 +272,9 @@ html, body {
   height: 51px;
   z-index: 220;
   cursor: pointer;
-  background: transparent;
+  /* rgba(0,0,0,0.001) ensures mobile browsers register taps */
+  background: rgba(0,0,0,0.001);
+  -webkit-tap-highlight-color: transparent;
 }
 
 .info-trigger-overlay.is-hidden {
