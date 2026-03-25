@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moguls</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── MOGULS LOGO ─────────────────────────────────────── -->
+  <svg class="moguls-logo" viewBox="0 0 1432 303" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M804.952 179.615H853.133V234.673C848.471 235.193 845.623 235.452 844.589 235.452C801.46 235.452 767.65 198.747 767.65 151.504C767.65 104.261 805.344 67.5555 853.909 67.5555C881.3 67.5555 907.197 78.5832 922.408 95.8114V20.3205C901.77 7.27682 873.611 0 843.414 0C776.522 0 723.313 39.0989 703.052 97.5303C681.511 40.0787 626.256 0 560.027 0C474.544 0 407.324 66.7684 407.324 151.496C407.324 236.224 474.544 302.992 560.027 302.992C626.44 302.992 681.822 262.688 703.235 204.972C723.889 263.178 777.985 302.992 844.581 302.992C875.274 302.992 904.032 295.185 923.071 281.515V115.57H804.944V179.607L804.952 179.615ZM560.043 235.067C514.972 235.067 480.778 199.534 480.778 151.504C480.778 103.474 514.972 67.9411 560.043 67.9411C605.115 67.9411 639.309 103.474 639.309 151.504C639.309 199.534 605.115 235.067 560.043 235.067Z" fill="#D32506"/>
+    <path d="M1062.5 198.747C1062.5 224.907 1051.23 235.059 1034.52 235.059C1017.82 235.059 1006.55 224.907 1006.55 198.747V4.69058H936.603V204.217C936.603 267.082 977.79 303 1034.52 303C1091.26 303 1132.44 267.074 1132.44 204.217V4.69058H1062.5V198.747Z" fill="#D32506"/>
+    <path d="M1431.61 99.1848C1432 95.6749 1432 92.5505 1432 89.4262C1432 39.0587 1394.31 0.00803161 1341.86 0.00803161C1289.41 0.00803161 1248.6 37.0989 1248.6 89.8117C1248.6 129.248 1271.52 152.677 1290.56 174.539C1304.55 190.547 1316.21 205.775 1316.21 226.079C1316.21 252.729 1301.48 274.68 1272.73 295.763V232.328H1216.78V4.69058H1146.84V298.317H1356.62C1377.99 277.234 1389.65 249.902 1389.65 221.003C1389.65 185.085 1371.77 163.608 1354.29 145.255C1337.58 127.682 1321.64 112.847 1321.64 90.9843C1321.64 77.7078 1329.03 67.9491 1342.24 67.9491C1352.34 67.9491 1361.28 73.8043 1361.28 92.157C1361.28 94.1087 1361.28 96.454 1360.89 99.1848H1431.61Z" fill="#D32506"/>
+    <path d="M245.189 139.007V4.69058H210.995L0 298.317H88.5928L174.86 176.491V298.317H216.047L327.172 141.745V298.317H397.892V4.69058H340.384L245.189 139.007Z" fill="#D32506"/>
+  </svg>
+
+  <!-- ── SUBSCRIBE WIDGET (upper 66%) ────────────────────── -->
+  <div class="subscribe-area">
+    <div class="mc-widget">
+      <p class="mc-label">Sign up for updates and priority access to pre-orders</p>
+      <form
+        class="mc-form"
+        action="https://farleymedia.us22.list-manage.com/subscribe/post?u=f5ad6818456c2ef77e3ced22b&amp;id=004ff4fa47&amp;f_id=00a7c2e1f0"
+        method="post"
+        target="_blank"
+        novalidate
+      >
+        <div style="position:absolute;left:-5000px" aria-hidden="true">
+          <input type="text" name="b_f5ad6818456c2ef77e3ced22b_004ff4fa47" tabindex="-1" value="" />
+        </div>
+        <input type="email" name="EMAIL" placeholder="your@email.com" required />
+        <button type="submit">Subscribe</button>
+      </form>
+      <p class="mc-fine-print">By subscribing, you agree to be contacted by Farley Media with updates, pre-order information, and related communications. You can unsubscribe at any time.</p>
+    </div>
+  </div>
+
+  <!-- ── INFO PANEL (diagonal expand from top-right) ─────── -->
+  <div class="info-panel" id="infoPanel" aria-hidden="true">
+    <p class="info-panel__text" id="infoPanelText">
+      Moguls is a coffee table book coming Fall 2026, sharing stories behind the history of British Columbia's ski hills. Sign up to our email list for updates and first access to pre-orders.
+    </p>
+    <p class="info-panel__text info-panel__text--email" id="infoPanelEmail">
+      For all other enquiries please email <a href="mailto:lindsay@farleymedia.ca">lindsay@farleymedia.ca</a>
+    </p>
+
+    <!-- Bottom-left bar: [diamond/X] INFO — entire bar is clickable -->
+    <div class="info-panel__info-bar" id="infoPanelBar">
+      <!-- Invisible click target spanning entire bar -->
+      <button class="info-panel__close" id="infoPanelClose" aria-label="Close info"></button>
+      <div class="info-panel__icon-cell">
+        <!-- Diamond (visible when closed) -->
+        <svg class="icon--panel-diamond" width="18" height="27" viewBox="0 0 18 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M9.072 0L18 13.392L8.928 27L0 13.608L9.072 0Z" fill="black"/>
+        </svg>
+        <!-- X (visible when open) -->
+        <svg class="icon--panel-x" width="16" height="16" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M25.4551 4.24219L16.9697 12.7275L25.4551 21.2129L21.2129 25.4551L12.7275 16.9697L4.24219 25.4551L0 21.2129L8.48535 12.7275L0 4.24219L4.24219 0L12.7275 8.48535L21.2129 0L25.4551 4.24219Z" fill="black"/>
+        </svg>
+      </div>
+      <div class="info-panel__info-label">
+        <svg width="56" height="21" viewBox="0 0 56 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M3.67789 20.5909H0V0.409092H3.67789V20.5909Z" fill="white"/>
+          <path d="M22.2626 20.5909H18.1552L9.8598 5.91818H9.80611V20.5909H6.12821V0.409092H10.3162L18.531 15.0818H18.5847V0.409092H22.2626V20.5909Z" fill="white"/>
+          <path d="M34.5375 3.9H28.0945V8.83636H34.2422V12.3273H28.0945V20.5909H24.4166V0.409092H34.5375V3.9Z" fill="white"/>
+          <path d="M56 10.5545C56 16.3636 51.302 21 45.6106 21C39.9193 21 35.2212 16.3636 35.2212 10.5545C35.2212 4.69091 39.8656 0 45.6106 0C51.3557 0 56 4.69091 56 10.5545ZM52.3221 10.5273C52.3221 6.73636 49.4227 3.49091 45.6106 3.49091C41.7985 3.49091 38.8991 6.73636 38.8991 10.5273C38.8991 14.2909 41.8522 17.5091 45.6106 17.5091C49.3691 17.5091 52.3221 14.2909 52.3221 10.5273Z" fill="white"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── INFO TRIGGER BUTTON ─────────────────────────────── -->
+  <button
+    class="info-trigger"
+    id="infoTrigger"
+    aria-expanded="false"
+    aria-controls="infoPanel"
+    aria-label="Info"
+  >
+    <div class="info-trigger__diamond-cell">
+      <svg class="icon--diamond" width="18" height="27" viewBox="0 0 18 27" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M9.072 0L18 13.392L8.928 27L0 13.608L9.072 0Z" fill="black"/>
+      </svg>
+    </div>
+    <div class="info-trigger__bar">
+      <svg width="56" height="21" viewBox="0 0 56 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M3.67789 20.5909H0V0.409092H3.67789V20.5909Z" fill="white"/>
+        <path d="M22.2626 20.5909H18.1552L9.8598 5.91818H9.80611V20.5909H6.12821V0.409092H10.3162L18.531 15.0818H18.5847V0.409092H22.2626V20.5909Z" fill="white"/>
+        <path d="M34.5375 3.9H28.0945V8.83636H34.2422V12.3273H28.0945V20.5909H24.4166V0.409092H34.5375V3.9Z" fill="white"/>
+        <path d="M56 10.5545C56 16.3636 51.302 21 45.6106 21C39.9193 21 35.2212 16.3636 35.2212 10.5545C35.2212 4.69091 39.8656 0 45.6106 0C51.3557 0 56 4.69091 56 10.5545ZM52.3221 10.5273C52.3221 6.73636 49.4227 3.49091 45.6106 3.49091C41.7985 3.49091 38.8991 6.73636 38.8991 10.5273C38.8991 14.2909 41.8522 17.5091 45.6106 17.5091C49.3691 17.5091 52.3221 14.2909 52.3221 10.5273Z" fill="white"/>
+      </svg>
+    </div>
+  </button>
+
+  <script>
+    /* ── WRAP WORDS FOR LINE-BY-LINE REVEAL ─────────────────── */
+    function wrapWords(el) {
+      const text = el.textContent.trim();
+      el.textContent = '';
+      text.split(/\s+/).forEach((word, i) => {
+        const span = document.createElement('span');
+        span.className = 'line-word';
+        span.textContent = word;
+        span.style.setProperty('--delay', (0.5 + i * 0.03) + 's');
+        el.appendChild(span);
+        el.appendChild(document.createTextNode(' '));
+      });
+    }
+
+    function wrapEmailLine(el) {
+      // Preserve the anchor tag while wrapping surrounding text
+      const children = Array.from(el.childNodes);
+      const fragment = document.createDocumentFragment();
+      let wordIndex = 0;
+
+      children.forEach(child => {
+        if (child.nodeType === Node.TEXT_NODE) {
+          const words = child.textContent.trim().split(/\s+/).filter(w => w);
+          words.forEach(word => {
+            const span = document.createElement('span');
+            span.className = 'line-word';
+            span.textContent = word;
+            span.style.setProperty('--delay', (0.8 + wordIndex * 0.03) + 's');
+            fragment.appendChild(span);
+            fragment.appendChild(document.createTextNode(' '));
+            wordIndex++;
+          });
+        } else if (child.nodeType === Node.ELEMENT_NODE) {
+          const span = document.createElement('span');
+          span.className = 'line-word';
+          span.style.setProperty('--delay', (0.8 + wordIndex * 0.03) + 's');
+          span.appendChild(child.cloneNode(true));
+          fragment.appendChild(span);
+          fragment.appendChild(document.createTextNode(' '));
+          wordIndex++;
+        }
+      });
+
+      el.textContent = '';
+      el.appendChild(fragment);
+    }
+
+    // Process text elements
+    const mainText = document.getElementById('infoPanelText');
+    const emailText = document.getElementById('infoPanelEmail');
+    wrapWords(mainText);
+    wrapEmailLine(emailText);
+
+    /* ── PANEL LOGIC ───────────────────────────────────────── */
+    const trigger  = document.getElementById('infoTrigger');
+    const panel    = document.getElementById('infoPanel');
+    const closeBtn = document.getElementById('infoPanelClose');
+
+    const CLOSED_W = 160;
+    const CLOSED_H = 51;
+
+    function getOpenSize() {
+      const isMobile = window.innerWidth <= 767;
+      const targetW = isMobile ? window.innerWidth : Math.min(480, window.innerWidth * 0.9);
+
+      panel.style.transition = 'none';
+      panel.style.width = targetW + 'px';
+      panel.style.height = 'auto';
+      panel.classList.add('is-open');
+      const h = panel.scrollHeight;
+      panel.classList.remove('is-open');
+      panel.style.width = CLOSED_W + 'px';
+      panel.style.height = CLOSED_H + 'px';
+      panel.offsetHeight; // force reflow
+      panel.style.transition = '';
+      return { w: targetW, h };
+    }
+
+    function open() {
+      const { w, h } = getOpenSize();
+      panel.style.width = w + 'px';
+      panel.style.height = h + 'px';
+      panel.classList.add('is-open');
+      trigger.classList.add('is-open');
+      trigger.setAttribute('aria-expanded', 'true');
+      panel.setAttribute('aria-hidden', 'false');
+    }
+
+    function close() {
+      panel.style.width = CLOSED_W + 'px';
+      panel.style.height = CLOSED_H + 'px';
+      panel.classList.remove('is-open');
+      trigger.classList.remove('is-open');
+      trigger.setAttribute('aria-expanded', 'false');
+      panel.setAttribute('aria-hidden', 'true');
+    }
+
+    trigger.addEventListener('click', (e) => {
+      e.stopPropagation();
+      open();
+    });
+
+    closeBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      close();
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!trigger.contains(e.target) && !panel.contains(e.target)) {
+        close();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') close();
+    });
+  </script>
+  <script src="ski-effect.js"></script>
+
+</body>
+</html>
