@@ -8,6 +8,11 @@
 </head>
 <body>
 
+  <!-- ── INSTAGRAM LINK ──────────────────────────────────── -->
+  <a class="ig-link" href="https://www.instagram.com/mogulsbc/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+    <img src="assets/ig.svg" alt="Instagram" />
+  </a>
+
   <!-- ── MOGULS LOGO ─────────────────────────────────────── -->
   <svg class="moguls-logo" viewBox="0 0 1432 303" fill="none" xmlns="http://www.w3.org/2000/svg">
     <path d="M804.952 179.615H853.133V234.673C848.471 235.193 845.623 235.452 844.589 235.452C801.46 235.452 767.65 198.747 767.65 151.504C767.65 104.261 805.344 67.5555 853.909 67.5555C881.3 67.5555 907.197 78.5832 922.408 95.8114V20.3205C901.77 7.27682 873.611 0 843.414 0C776.522 0 723.313 39.0989 703.052 97.5303C681.511 40.0787 626.256 0 560.027 0C474.544 0 407.324 66.7684 407.324 151.496C407.324 236.224 474.544 302.992 560.027 302.992C626.44 302.992 681.822 262.688 703.235 204.972C723.889 263.178 777.985 302.992 844.581 302.992C875.274 302.992 904.032 295.185 923.071 281.515V115.57H804.944V179.607L804.952 179.615ZM560.043 235.067C514.972 235.067 480.778 199.534 480.778 151.504C480.778 103.474 514.972 67.9411 560.043 67.9411C605.115 67.9411 639.309 103.474 639.309 151.504C639.309 199.534 605.115 235.067 560.043 235.067Z" fill="#D32506"/>
@@ -94,6 +99,9 @@
     </div>
   </button>
 
+  <!-- Invisible click zone sits on top of everything to open/close nav -->
+  <div class="info-trigger-overlay" id="infoOverlay"></div>
+
   <script>
     /* ── WRAP WORDS FOR LINE-BY-LINE REVEAL ─────────────────── */
     function wrapWords(el) {
@@ -152,6 +160,7 @@
     const trigger  = document.getElementById('infoTrigger');
     const panel    = document.getElementById('infoPanel');
     const closeBtn = document.getElementById('infoPanelClose');
+    const overlay  = document.getElementById('infoOverlay');
 
     const CLOSED_W = 160;
     const CLOSED_H = 51;
@@ -179,6 +188,7 @@
       panel.style.height = h + 'px';
       panel.classList.add('is-open');
       trigger.classList.add('is-open');
+      overlay.classList.add('is-hidden');
       trigger.setAttribute('aria-expanded', 'true');
       panel.setAttribute('aria-hidden', 'false');
     }
@@ -188,11 +198,12 @@
       panel.style.height = CLOSED_H + 'px';
       panel.classList.remove('is-open');
       trigger.classList.remove('is-open');
+      overlay.classList.remove('is-hidden');
       trigger.setAttribute('aria-expanded', 'false');
       panel.setAttribute('aria-hidden', 'true');
     }
 
-    trigger.addEventListener('click', (e) => {
+    overlay.addEventListener('click', (e) => {
       e.stopPropagation();
       open();
     });
